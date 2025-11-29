@@ -1,0 +1,62 @@
+body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      margin: 0;
+      padding: 20px;
+    }
+
+    /* ID Selector */
+    #about-section {
+      background-color: rgba(173, 216, 230, 0.3);
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    /* Class Selector */
+    .highlight {
+      color: rgb(34, 139, 34);
+      font-weight: bold;
+    }
+
+    /* Attribute Selector */
+    a[href^="https"] {
+      color: hsl(210, 80%, 40%);
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* Pseudo-class Selector */
+    a:hover {
+      color: #ff5733;
+    }
+
+    /* Pseudo-element Selector */
+    p::first-letter {
+      font-size: 2rem;
+      color: #ff4500;
+      font-weight: bold;
+    }
+
+    /* Movie List Styling */
+    ul.movie-list li {
+      font-size: 18px;
+      margin-bottom: 6px;
+    }
+
+    ul.movie-list li.favorite {
+      color: #d63384;
+      font-weight: bold;
+      background-color: rgba(255, 182, 193, 0.4);
+      padding: 5px;
+      border-radius: 5px;
+    }
+
+    /* Ordered List Custom Styling */
+    ol.city-list li {
+      font-size: 18px;
+      margin: 5px 0;
+      background-color: hsl(50, 100%, 90%);
+      padding: 6px;
+      border-left: 4px solid hsl(45, 90%, 50%);
+      border-radius: 4px;
+    }

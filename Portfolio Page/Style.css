@@ -1,0 +1,113 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+/* NAVBAR */
+.navbar {
+    background: linear-gradient(90deg, #ffcf56, #ff9e2a);
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #000;
+    font-size: 24px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-size: 18px;
+    color: black;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: white;
+}
+
+/* HOME SECTION */
+.home {
+    text-align: center;
+    padding: 30px;
+    background: #ffffff;
+    margin: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.highlight {
+    color: rgb(232, 61, 61);
+}
+
+.profile-img {
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    margin-top: 15px;
+}
+
+.resume-btn {
+    background: #c7b83f;
+    border: none;
+    padding: 10px 18px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.resume-btn:hover {
+    background: #b5a532;
+}
+
+/* ABOUT */
+.about, .skills, .projects, .contact {
+    background: #ffffff;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* PROJECT CARDS */
+.project-item {
+    background: #f9f1c8;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border-left: 6px solid #eaba2a;
+}
+
+.project-item a {
+    text-decoration: none;
+    color: #d95333;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #8cdf58;
+    margin-top: 20px;
+    font-weight: bold;
+}
